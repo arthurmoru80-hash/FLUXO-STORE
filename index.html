@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fluxo Store | Jogos Xbox, Gift Cards e Contas</title>
+
+  <!-- ESTILO PROFISSIONAL -->
+  <style>
+    :root {
+      --cor-principal: #0f7a3d; /* Verde Xbox (editável) */
+      --cor-secundaria: #0b0b0b;
+      --cor-card: #151515;
+      --cor-texto: #ffffff;
+      --cor-destaque: #22c55e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    body {
+      background: var(--cor-secundaria);
+      color: var(--cor-texto);
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, var(--cor-principal), #0c3b1f);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    /* MENU */
+    nav {
+      background: #000;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px;
+      border-bottom: 2px solid var(--cor-principal);
+    }
+
+    nav a {
+      color: var(--cor-texto);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+    }
+
+    nav a:hover {
+      color: var(--cor-destaque);
+    }
+
+    /* CONTAINER */
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    .titulo {
+      margin-bottom: 30px;
+      font-size: 1.8rem;
+      border-left: 5px solid var(--cor-principal);
+      padding-left: 15px;
+    }
+
+    /* PRODUTOS */
+    .produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: var(--cor-card);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 20px rgba(34,197,94,0.4);
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      opacity: 0.8;
+      margin-bottom: 15px;
+    }
+
+    .preco {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: var(--cor-destaque);
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      display: block;
+      text-align: center;
+      padding: 12px;
+      background: var(--cor-principal);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: var(--cor-destaque);
+      color: #000;
+    }
+
+    /* RODAPÉ */
+    footer {
+      background: #000;
+      border-top: 2px solid var(--cor-principal);
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+
+    footer span {
+      color: var(--cor-destaque);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>FLUXO STORE</h1>
+    <p>Loja Profissional de Jogos Xbox, Gift Cards e Contas Digitais</p>
+  </header>
+
+  <!-- MENU -->
+  <nav>
+    <a href="#">Início</a>
+    <a href="#jogos">Jogos Xbox</a>
+    <a href="#giftcards">Gift Cards</a>
+    <a href="#contas">Contas</a>
+    <a href="#suporte">Suporte</a>
+  </nav>
+
+  <!-- CONTEÚDO -->
+  <section class="container" id="jogos">
+    <div class="titulo">🎮 Jogos Xbox</div>
+
+    <div class="produtos">
+      <div class="card">
+        <img src="https://via.placeholder.com/400x200" alt="GTA V Xbox">
+        <div class="card-content">
+          <h3>GTA V – Xbox One / Series</h3>
+          <p>Ativação digital imediata • Original</p>
+          <div class="preco">R$ 79,90</div>
+          <a href="https://wa.me/5521999925784text=Quero%20comprar%20GTA%20V%20Xbox" class="btn">Comprar no WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/400x200" alt="Forza Horizon">
+        <div class="card-content">
+          <h3>Forza Horizon 5</h3>
+          <p>Xbox Series • Digital</p>
+          <div class="preco">R$ 99,90</div>
+          <a href="https://wa.me/5521999925784?text=Quero%20comprar%20Forza%20Horizon%205" class="btn">Comprar no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="giftcards">
+    <div class="titulo">💳 Gift Cards Xbox</div>
+    <div class="produtos">
+      <div class="card">
+        <img src="https://via.placeholder.com/400x200" alt="Gift Card Xbox">
+        <div class="card-content">
+          <h3>Gift Card Xbox R$100</h3>
+          <p>Entrega imediata • Código oficial</p>
+          <div class="preco">R$ 100,00</div>
+          <a href="https://wa.me/5521999925784?text=Quero%20Gift%20Card%20Xbox%20100" class="btn">Comprar no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="contas">
+    <div class="titulo">🧾 Contas Digitais</div>
+    <div class="produtos">
+      <div class="card">
+        <img src="https://via.placeholder.com/400x200" alt="Conta Xbox">
+        <div class="card-content">
+          <h3>Conta Xbox com Jogos</h3>
+          <p>Conta verificada • Suporte total</p>
+          <div class="preco">R$ 149,90</div>
+          <a href="https://discord.gg/YmaPEdHXxK" class="btn">Comprar no Discord</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="suporte">
+    <div class="titulo">🛡️ Suporte & Garantia</div>
+    <p style="line-height:1.8; opacity:0.85;">
+      ✔ Entrega rápida<br>
+      ✔ Garantia em todos os produtos<br>
+      ✔ Suporte via WhatsApp e Discord<br>
+      ✔ Atendimento humano e confiável<br><br>
+      📲 WhatsApp: (+55 21999925784)<br>
+      💬 Discord: (FLUXO STORE OFC)
+    </p>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>© 2026 <span>Fluxo Store</span> — Empresa registrada no setor digital</p>
+    <p>Atendimento oficial via WhatsApp e Discord</p>
+  </footer>
+
+  <!-- TERMOS E REGRAS -->
+  <section class="container" id="regras">
+    <div class="titulo">📜 Termos, Regras e Política Anti‑Golpe</div>
+    <p style="line-height:1.9; opacity:0.9;">
+      <strong>1. Compra Segura</strong><br>
+      Todos os produtos da Fluxo Store são digitais e entregues após confirmação de pagamento.
+      Trabalhamos apenas com produtos originais e verificados.<br><br>
+
+      <strong>2. Canais Oficiais</strong><br>
+      As vendas são realizadas exclusivamente pelos nossos canais oficiais:
+      WhatsApp e Discord informados neste site. Não nos responsabilizamos por contatos externos.<br><br>
+
+      <strong>3. Anti‑Golpe</strong><br>
+      Nunca solicitamos códigos de verificação, senhas ou acesso completo à sua conta.
+      Qualquer pedido fora desse padrão é tentativa de golpe.<br><br>
+
+      <strong>4. Garantia</strong><br>
+      Todos os produtos possuem garantia conforme descrito no anúncio.
+      Em caso de problemas, o suporte deve ser acionado imediatamente.<br><br>
+
+      <strong>5. Reembolso</strong><br>
+      Produtos digitais não são reembolsáveis após entrega, salvo erro comprovado da loja.<br><br>
+
+      <strong>6. Responsabilidade do Cliente</strong><br>
+      É responsabilidade do cliente fornecer informações corretas no momento da compra.
+      Erros de digitação podem atrasar a entrega.<br><br>
+
+      <strong>Fluxo Store</strong> atua com transparência, segurança e compromisso com o cliente.
+    </p>
+  </section>
+
+</body>
+</html>
